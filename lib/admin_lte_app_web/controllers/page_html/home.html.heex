@@ -1,0 +1,234 @@
+<div class="container-fluid">
+
+  <div class="row mb-4">
+    <div class="col-12">
+      <div class="card bg-primary">
+        <div class="card-body">
+          <h2>AdminLTE Phoenix Dashboard</h2>
+          <p class="mb-0">
+            Welcome to your administration panel.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+
+    <div class="col-lg-3 col-6">
+      <div class="small-box bg-info">
+        <div class="inner">
+          <h3>150</h3>
+          <p>Users</p>
+        </div>
+
+        <div class="icon">
+          👥
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-6">
+      <div class="small-box bg-success">
+        <div class="inner">
+          <h3>53%</h3>
+          <p>Sales Growth</p>
+        </div>
+
+        <div class="icon">
+          📈
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-6">
+      <div class="small-box bg-warning">
+        <div class="inner">
+          <h3>44</h3>
+          <p>Tickets</p>
+        </div>
+
+        <div class="icon">
+          🎫
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-6">
+      <div class="small-box bg-danger">
+        <div class="inner">
+          <h3>65%</h3>
+          <p>Server Load</p>
+        </div>
+
+        <div class="icon">
+          🖥️
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="row">
+
+    <div class="col-md-6">
+
+      <div class="card">
+
+        <div class="card-header">
+          <h3 class="card-title">
+            Quick Actions
+          </h3>
+        </div>
+
+        <div class="card-body">
+
+          <button
+            class="btn btn-primary me-2 mb-2"
+            data-bs-toggle="tooltip"
+            title="Create a new user"
+          >
+            Add User
+          </button>
+
+          <button
+            class="btn btn-success me-2 mb-2"
+            data-bs-toggle="tooltip"
+            title="Generate a report"
+          >
+            Create Report
+          </button>
+
+          <button
+            class="btn btn-warning me-2 mb-2"
+            data-bs-toggle="tooltip"
+            title="Backup database"
+          >
+            Backup
+          </button>
+
+          <button
+            class="btn btn-info mb-2"
+            data-bs-toggle="modal"
+            data-bs-target="#systemModal"
+          >
+            System Info
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="col-md-6">
+
+      <div class="card">
+
+        <div class="card-header">
+          <h3 class="card-title">
+            System Status
+          </h3>
+        </div>
+
+        <div class="card-body">
+
+          <p>
+            Database
+            <span class="badge bg-success float-end">
+              Online
+            </span>
+          </p>
+
+          <p>
+            Redis
+            <span class="badge bg-success float-end">
+              Connected
+            </span>
+          </p>
+
+          <p>
+            Email Service
+            <span class="badge bg-warning float-end">
+              Delayed
+            </span>
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- Modal -->
+<div
+  class="modal fade"
+  id="systemModal"
+  tabindex="-1"
+  aria-hidden="true"
+>
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">
+          System Information
+        </h5>
+
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+        >
+        </button>
+      </div>
+
+      <div class="modal-body">
+
+        <table class="table table-bordered">
+          <tbody>
+            <tr>
+              <th>Application</th>
+              <td>AdminLTE Phoenix</td>
+            </tr>
+
+            <tr>
+              <th>Version</th>
+              <td>1.0.0</td>
+            </tr>
+
+            <tr>
+              <th>Environment</th>
+              <td>Development</td>
+            </tr>
+
+            <tr>
+              <th>Status</th>
+              <td>
+                <span class="badge bg-success">
+                  Running
+                </span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+      </div>
+
+      <div class="modal-footer">
+        <button
+          type="button"
+          class="btn btn-secondary"
+          data-bs-dismiss="modal"
+        >
+          Close
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
